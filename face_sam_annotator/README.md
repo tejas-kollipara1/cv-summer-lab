@@ -71,13 +71,23 @@ Open your browser at **http://localhost:7860**
 
 ### Workflow in the UI
 
-1. Click **Upload Image** and pick an image.
+#### Single Image Mode
+1. Go to the **Single Image** tab, click **Upload Image**, and pick an image.
 2. Click **Auto-detect & Segment Faces** — colored masks appear.
-3. **Click a mask** on the canvas to select it (yellow border).
-4. Refine with **Add Foreground Point** or **Add Background Point**, then click on the canvas.
-5. Use **Delete Selected Mask** to remove bad masks.
-6. To segment a missed face manually: enter pixel coordinates in the **Manual Box → SAM** fields and click **Segment Box**.
-7. Click **Export COCO JSON** → saved to `output/annotations.json`.
+3. **Select a mask** from the "Select mask to edit" dropdown.
+4. **Refine with paint:** Brush over the area you want to modify on the "Paint here" canvas, then click **Add painted region** or **Remove painted region**.
+5. To create a completely new mask manually, brush over a face and click **Create new mask from paint**.
+6. Use **Delete Selected Mask** to remove bad masks.
+7. To segment a missed face with bounding boxes: open **Manual Box → SAM**, enter pixel coordinates, and click **Segment Box**.
+8. Click **Export Single Image** → saved to `output/annotations.json` in COCO format.
+
+#### Batch (ZIP) Mode
+1. Go to the **Batch (ZIP)** tab and click **Upload ZIP** to upload a folder of images. 
+2. The app will auto-segment the first image.
+3. Edit the masks as necessary using the paint tools.
+4. Use **Skip**, **Previous**, and **Next & Save** buttons to navigate through the images. Your progress is cached automatically as you navigate.
+5. You can click **Save All (Current Progress)** at any time to checkpoint your annotations.
+6. Once finished, click **Finish & Export** to generate a single COCO JSON file aggregating all annotated images.
 
 ---
 
