@@ -1,0 +1,9 @@
+torch>=2.0.0
+torchvision>=0.15.0
+gradio>=4.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+pycocotools>=2.0.7
+mediapipe>=0.10.0
+segment-anything @ git+https://github.com/facebookresearch/segment-anything.git
